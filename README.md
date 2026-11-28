@@ -44,6 +44,7 @@ flowchart TB
     D --> D4[Data Quality / Excel Tests]
     D --> D5[Ride-Hailing Funnel / A-B Hypotheses]
     D --> D6[RKC Data Quality / VBA]
+    D --> D7[AIDA64 Inventory ETL]
 
     R --> R1[EEG Analysis - SPSS]
     R --> R2[Hypotheses / Correlations / Regression]
@@ -61,6 +62,7 @@ flowchart TB
 
 | Проект | О чём проект | Стек | Результат |
 |---|---|---|---|
+| [AIDA64 Inventory Parser](./aida64-inventory-parser/) | Практический ETL-проект для инвентаризации IT-активов: пакетный парсинг CSV/ZIP, нормализация характеристик оборудования, проверки качества данных и автоматизация Excel | Python, pandas, openpyxl, Jupyter Notebook, ETL, Data Quality | Обработаны 44 реальных отчёта и синтетический пакет из 160 отчётов без потери строк; сформирован реестр из 20 столбцов, журнал проверок и статистика полноты |
 | [Ride-Hailing Product Funnel & A/B Hypotheses](./ride-hailing-product-analysis/) | Продуктовый анализ 101 500 сессий ride-hailing приложения: воронка, сегментация, проблемные сценарии и подготовка гипотез для A/B-тестов | Python, pandas, SciPy, Matplotlib, Product Analytics, A/B, ICE | Найдены ключевые точки потерь и проблемные сегменты, выполнена парная проверка Android/iOS критерием Уилкоксона, сформированы 7 SMART-гипотез, ICE-рейтинг и мини-дизайн TOP-3 A/B-тестов |
 | [Salary EDA](./salary-eda/) | Анализ учебного датасета о зарплатах: очистка, распределения, факторы дохода, верхний зарплатный дециль | Python, pandas, Matplotlib, Seaborn, statsmodels | Подготовлена очищенная выборка, построены визуализации и OLS-модели, описан профиль верхних зарплат |
 | [Global YouTube Statistics Analysis](./youtube-statistics-analysis/) | EDA и статистический анализ популярных YouTube-каналов: пропуски, распределения, корреляции, линейная и логистическая регрессия | Python, pandas, SciPy, scikit-learn, Matplotlib, Seaborn, missingno | Сравнены Pearson/Spearman, проведена диагностика остатков, классификация оценена по accuracy и macro F1 с stratify и baseline |
@@ -77,6 +79,7 @@ flowchart TB
 ## Основные навыки
 
 - Python и pandas для анализа данных;
+- ETL-процессы, пакетный парсинг CSV/ZIP, контроль качества и автоматизация Excel-отчётности;
 - SQL для аналитических запросов;
 - REST API и интеграции внешних сервисов;
 - локальные LLM, AI-assisted workflows и сравнительное тестирование моделей;
